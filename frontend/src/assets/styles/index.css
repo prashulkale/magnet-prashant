@@ -1,0 +1,128 @@
+main {
+  min-height: 80vh;
+}
+
+.rating span {
+  margin: 0.1rem;
+}
+
+.rating svg {
+  color: #f8e825;
+}
+
+.rating-text {
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding-left: 0.5rem;
+}
+
+.product-title {
+  height: 2.5em; /* Set a fixed height */
+  overflow: hidden; /* Hide overflow content */
+  text-overflow: ellipsis; /* Add ellipsis for long text */
+  white-space: nowrap; /* Prevent wrapping */
+}
+
+table td,
+table th {
+  text-align: center;
+}
+
+.review {
+  margin-top: 30px;
+}
+
+.review h2 {
+  font-size: 24px;
+  background: #f4f4f4;
+  padding: 10px;
+  border: 1px solid #ddd;
+}
+
+.review button {
+  margin-top: 10px;
+}
+
+.carousel-caption {
+  position: absolute;
+  width: 100%;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+}
+
+/* Light mode base */
+body {
+  background-color: #fff;
+  color: #212529;
+}
+
+.card {
+  background-color: #fff;
+  border-color: #e5e7eb;
+  color: #212529;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.35), 0 0 0 1px rgba(255,255,255,0.05) inset;
+}
+
+.card h3 {
+  color: #34d399; /* emerald-400 */
+}
+
+/* .navbar {
+  background: linear-gradient(90deg, #0ea5e9 0%, #8b5cf6 50%, #ef4444 100%) !important;
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+} */
+
+.navbar .nav-link, .navbar .navbar-brand {
+  color: inherit !important;
+}
+.navbar .nav-link:hover, .navbar .navbar-brand:hover {
+  color: inherit !important;
+}
+
+
+
+.btn-primary {
+  background-color: #0d6efd;
+  border-color: #0d6efd;
+}
+.btn-primary:hover {
+  background-color: #0b5ed7;
+  border-color: #0a58ca;
+}
+
+.btn-success { background-color: #16a34a; border-color: #16a34a; }
+.btn-success:hover { background-color: #15803d; border-color: #15803d; }
+.btn-warning { background-color: #f59e0b; border-color: #f59e0b; color: #0b1020; }
+.btn-warning:hover { background-color: #d97706; border-color: #d97706; color: #0b1020; }
+.btn-danger { background-color: #ef4444; border-color: #ef4444; }
+.btn-danger:hover { background-color: #dc2626; border-color: #dc2626; }
+.btn-info { background-color: #0ea5e9; border-color: #0ea5e9; }
+.btn-info:hover { background-color: #0284c7; border-color: #0284c7; }
+
+/* Use default light buttons */
+
+/* Use default alert colors */
+
+a, a:visited { color: #0d6efd; }
+a:hover { color: #0b5ed7; }
+
+/* Responsive tweaks */
+.product-title {
+  height: auto;
+  white-space: normal;
+}
+
+@media (max-width: 576px) {
+  .card img {
+    height: 200px;
+    object-fit: cover;
+  }
+  .navbar .navbar-brand span { font-size: 1.25rem !important; }
+}
